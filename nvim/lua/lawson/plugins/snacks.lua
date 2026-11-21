@@ -7,7 +7,7 @@ return {
     dashboard = { enabled = false },
     indent = { enabled = true },
     input = { enabled = true },
-    notifier = { enabled = true },
+    notifier = { enabled = false },
     quickfile = { enabled = true },
     scroll = { enabled = true },
     statuscolumn = { enabled = false },

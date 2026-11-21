@@ -34,3 +34,12 @@ opt.splitright = true
 opt.splitbelow = true
 
 opt.scrolloff = 10
+opt.sidescrolloff = 8
+opt.mouse = "a"
+opt.undofile = true
+opt.updatetime = 250
+opt.timeoutlen = 500
+opt.conceallevel = 2
+opt.confirm = true
+opt.fillchars = { eob = " " }
+opt.splitkeep = "screen"

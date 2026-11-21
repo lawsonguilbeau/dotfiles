@@ -1,6 +1,6 @@
 return {
   "chipsenkbeil/org-roam.nvim",
-  tag = "0.1.1",
+  branch = "main",
   dependencies = {
     {
       "nvim-orgmode/orgmode",

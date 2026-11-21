@@ -16,7 +16,13 @@ require("lazy").setup({ { import = "lawson.plugins" }, { import = "lawson.plugin
     enabled = true,
     notify = false,
   },
+  rocks = {
+    enabled = false,
+  },
   change_detection = {
     notify = false,
+  },
+  ui = {
+    border = "rounded",
   },
 })
