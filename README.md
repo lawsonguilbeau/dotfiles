@@ -6,6 +6,8 @@ Lawson's Dotfiles is a personal Linux desktop and terminal configuration reposit
 
 The configuration provides a consistent Tokyo Night desktop theme and productivity-focused terminal environment. It includes Hyprland window management, custom lock-screen layouts, Waybar status bars, tmux session persistence, modular Neovim plugins, and terminal utility themes.
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0c9b8a21-4994-4640-86f1-b2337600097c" />
+
 <!-- Screenshot/GIF placeholder: Add an image or GIF here in a future update. -->
 
 ## Tech Stack
